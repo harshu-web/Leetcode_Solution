@@ -6,6 +6,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/harshu-web/Leetcode_Solution/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/harshu-web/Leetcode_Solution/tree/master/0011-container-with-most-water) |
+| [3842-toggle-light-bulbs](https://github.com/harshu-web/Leetcode_Solution/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -61,6 +62,7 @@
 | ------- |
 | [0141-linked-list-cycle](https://github.com/harshu-web/Leetcode_Solution/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/harshu-web/Leetcode_Solution/tree/master/0142-linked-list-cycle-ii) |
+| [3842-toggle-light-bulbs](https://github.com/harshu-web/Leetcode_Solution/tree/master/3842-toggle-light-bulbs) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -75,4 +77,12 @@
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/harshu-web/Leetcode_Solution/tree/master/0234-palindrome-linked-list) |
+## Sorting
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/harshu-web/Leetcode_Solution/tree/master/3842-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/harshu-web/Leetcode_Solution/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
