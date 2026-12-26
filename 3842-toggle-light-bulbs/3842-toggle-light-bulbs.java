@@ -9,7 +9,7 @@ class Solution {
                 set.add(bulb);
             }
         }
-        ArrayList<Integer> ans=new ArrayList<>(set);
+        List<Integer> ans=new ArrayList<>(set);
         Collections.sort(ans);
         return ans;
     }
