@@ -39,6 +39,7 @@
 | [2235-add-two-integers](https://github.com/harshu-web/Leetcode_Solution/tree/master/2235-add-two-integers) |
 | [2396-strictly-palindromic-number](https://github.com/harshu-web/Leetcode_Solution/tree/master/2396-strictly-palindromic-number) |
 | [2769-find-the-maximum-achievable-number](https://github.com/harshu-web/Leetcode_Solution/tree/master/2769-find-the-maximum-achievable-number) |
+| [3894-traffic-signal-color](https://github.com/harshu-web/Leetcode_Solution/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
 | ------- |
@@ -85,4 +86,9 @@
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/harshu-web/Leetcode_Solution/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/harshu-web/Leetcode_Solution/tree/master/3894-traffic-signal-color) |
+## String
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/harshu-web/Leetcode_Solution/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
