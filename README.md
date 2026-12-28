@@ -11,6 +11,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/harshu-web/Leetcode_Solution/tree/master/0004-median-of-two-sorted-arrays) |
+| [0069-sqrtx](https://github.com/harshu-web/Leetcode_Solution/tree/master/0069-sqrtx) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -35,6 +36,7 @@
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/harshu-web/Leetcode_Solution/tree/master/0069-sqrtx) |
 | [0319-bulb-switcher](https://github.com/harshu-web/Leetcode_Solution/tree/master/0319-bulb-switcher) |
 | [2235-add-two-integers](https://github.com/harshu-web/Leetcode_Solution/tree/master/2235-add-two-integers) |
 | [2396-strictly-palindromic-number](https://github.com/harshu-web/Leetcode_Solution/tree/master/2396-strictly-palindromic-number) |
@@ -91,4 +93,8 @@
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/harshu-web/Leetcode_Solution/tree/master/3894-traffic-signal-color) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/harshu-web/Leetcode_Solution/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
